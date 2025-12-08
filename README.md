@@ -1,2 +1,0 @@
-# computer_science_assignments
-programing
